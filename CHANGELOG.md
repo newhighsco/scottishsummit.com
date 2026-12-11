@@ -1,3 +1,5 @@
+## [1.19.41](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.40...v1.19.41) (2026-12-11)
+
 ## [1.19.40](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.39...v1.19.40) (2026-12-09)
 
 ## [1.19.39](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.38...v1.19.39) (2026-12-07)
