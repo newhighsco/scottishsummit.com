@@ -3303,7 +3303,7 @@ __metadata:
     "@newhighsco/svgr-config": "npm:1.0.0"
     "@newhighsco/yarn-plugin-preset": "npm:1.1.4"
     "@storybook/nextjs": "npm:10.6.11"
-    chromatic: "npm:19.0.1"
+    chromatic: "npm:19.0.2"
     colorjs.io: "npm:0.7.1"
     concurrently: "npm:10.1.0"
     eslint: "npm:10.17.0"
@@ -7416,9 +7416,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:19.0.1":
-  version: 19.0.1
-  resolution: "chromatic@npm:19.0.1"
+"chromatic@npm:19.0.2":
+  version: 19.0.2
+  resolution: "chromatic@npm:19.0.2"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -7441,7 +7441,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c0/7ca530f0645789e6f7276720c26e4612d56472918527e9b347a709375ad8ca4a41e9dadcc0dd98a80e8f2c1791ae49d16643ea7739bdbae6f8868e1577d6c9b3
+  checksum: 10c0/dea5dfb25b443b62863a7ccc74986292e026664f88738013ab6d0efd95e2af0e2d94db0cf8c8611c2cd67ecdbbea3d2e6b45532da1eb1c1be745f02e41a39b55
   languageName: node
   linkType: hard
 
