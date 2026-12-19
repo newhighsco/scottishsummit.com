@@ -30,11 +30,7 @@ const nextConfig = {
       destination: 'https://fienta.com/scottish-summit-2026',
       permanent: false
     },
-    {
-      source: '/workshops',
-      destination: '/',
-      permanent: true
-    }
+    { source: '/workshops', destination: '/', permanent: true }
   ],
   transpilePackages: ['@newhighsco/chipset', '@newhighsco/press-start'],
   webpack: config => {
