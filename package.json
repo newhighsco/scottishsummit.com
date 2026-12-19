@@ -73,7 +73,7 @@
     "@newhighsco/svgr-config": "1.0.0",
     "@newhighsco/yarn-plugin-preset": "1.1.4",
     "@storybook/nextjs": "10.6.11",
-    "chromatic": "19.0.2",
+    "chromatic": "19.0.3",
     "colorjs.io": "0.7.1",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
