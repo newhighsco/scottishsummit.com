@@ -1,3 +1,9 @@
+## [1.19.46](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.45...v1.19.46) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/press-start to v2.10.0 ([#811](https://github.com/newhighsco/scottishsummit.com/issues/811)) ([78e3b00](https://github.com/newhighsco/scottishsummit.com/commit/78e3b002248eba60b51c54d8ed34806be28dad66))
+
 ## [1.19.45](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.44...v1.19.45) (2026-12-19)
 
 ## [1.19.44](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.43...v1.19.44) (2026-12-17)
