@@ -1,3 +1,9 @@
+## [1.19.48](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.47...v1.19.48) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2.3.0 ([#813](https://github.com/newhighsco/scottishsummit.com/issues/813)) ([6548c2c](https://github.com/newhighsco/scottishsummit.com/commit/6548c2cafab0a3197c98e8853fec45ee4f594bdc))
+
 ## [1.19.47](https://github.com/newhighsco/scottishsummit.com/compare/v1.19.46...v1.19.47) (2026-12-21)
 
 ### Bug Fixes
